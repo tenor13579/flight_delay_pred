@@ -6,4 +6,3 @@ __pycache__
 .github
 tests
 docker-compose.override.yml
-*.md

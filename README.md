@@ -14,7 +14,7 @@ cat > README.md << 'EOF'
 
 Cette API REST permet de prédire si un vol sera retardé en fonction de :
 - La compagnie aérienne et les aéroports de départ/arrivée
-- L'horaire de départ prévu
+
 - Les conditions météorologiques simplifiées
 
 Le service utilise un modèle de classification pré-entraîné (RandomForest/LogisticRegression) 
